@@ -1,0 +1,33 @@
+# virtual environments
+.venv/
+venv/
+
+# environment files
+.env
+.env.*
+
+# python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# test and coverage output
+.coverage
+.coverage.*
+htmlcov/
+
+# packaging/build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# local OS/editor files
+.DS_Store
+.idea/
+.vscode/

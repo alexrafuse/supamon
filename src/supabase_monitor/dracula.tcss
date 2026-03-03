@@ -1,0 +1,140 @@
+Screen {
+  background: #282a36;
+  color: #f8f8f2;
+}
+
+Header {
+  background: #44475a;
+  color: #f8f8f2;
+}
+
+Footer {
+  background: #44475a;
+  color: #f8f8f2;
+}
+
+#status-bar {
+  dock: top;
+  height: 1;
+  background: #6272a4;
+  color: #f8f8f2;
+  padding: 0 1;
+}
+
+TabbedContent {
+  height: 1fr;
+}
+
+TabPane {
+  padding: 1;
+}
+
+.controls {
+  height: auto;
+  margin-bottom: 1;
+}
+
+.control-input {
+  width: 1fr;
+  margin-right: 1;
+}
+
+.min-ms {
+  width: 16;
+}
+
+.mode-label {
+  width: 44;
+  color: #8be9fd;
+  content-align: left middle;
+  margin-right: 1;
+}
+
+RichLog {
+  border: round #6272a4;
+  background: #1f2230;
+  scrollbar-background: #44475a;
+  scrollbar-color: #bd93f9;
+}
+
+DataTable {
+  border: round #6272a4;
+  background: #1f2230;
+}
+
+DataTable > .datatable--header {
+  background: #44475a;
+  color: #f8f8f2;
+}
+
+#graph-summary {
+  border: round #6272a4;
+  background: #1f2230;
+  color: #f8f8f2;
+  padding: 0 2;
+  height: auto;
+  min-height: 3;
+}
+
+#graph-plots {
+  height: 1fr;
+}
+
+.graph-plot {
+  border: round #6272a4;
+  background: #1f2230;
+  color: #f8f8f2;
+  height: 1fr;
+  margin-top: 1;
+}
+
+Input {
+  background: #1f2230;
+  color: #f8f8f2;
+  border: tall #6272a4;
+}
+
+Input:focus {
+  border: tall #8be9fd;
+}
+
+#tail-filter,
+#agg-filter,
+#graph-filter,
+#services-filter {
+  width: 2fr;
+}
+
+#services-grid {
+  height: 1fr;
+  min-height: 28;
+}
+
+.services-panel {
+  width: 1fr;
+  height: 1fr;
+  margin-right: 1;
+}
+
+#source-panel {
+  width: 2fr;
+}
+
+#service-panel {
+  width: 3fr;
+}
+
+.services-title {
+  color: #ff79c6;
+  margin-bottom: 1;
+}
+
+#services-hint {
+  color: #8be9fd;
+  margin-top: 1;
+}
+
+#source-table,
+#service-table {
+  height: 1fr;
+}
